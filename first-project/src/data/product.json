@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Classic T-Shirt",
+    "price": 15.99,
+    "category": "Clothing",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 2,
+    "name": "Running Shoes",
+    "price": 59.99,
+    "category": "Footwear",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 3,
+    "name": "Leather Wallet",
+    "price": 25.5,
+    "category": "Accessories",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 4,
+    "name": "Headphones",
+    "price": 99.99,
+    "category": "Electronics",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 5,
+    "name": "Denim Jacket",
+    "price": 45.0,
+    "category": "Clothing",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 6,
+    "name": "Digital Watch",
+    "price": 75.99,
+    "category": "Accessories",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 7,
+    "name": "Backpack",
+    "price": 39.99,
+    "category": "Accessories",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 8,
+    "name": "Wireless Mouse",
+    "price": 19.99,
+    "category": "Electronics",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 9,
+    "name": "Office Chair",
+    "price": 120.0,
+    "category": "Furniture",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 10,
+    "name": "Table Lamp",
+    "price": 29.99,
+    "category": "Furniture",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 11,
+    "name": "Sunglasses",
+    "price": 18.99,
+    "category": "Accessories",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 12,
+    "name": "Laptop Stand",
+    "price": 32.5,
+    "category": "Electronics",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 13,
+    "name": "Yoga Mat",
+    "price": 22.0,
+    "category": "Sports",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 14,
+    "name": "Basketball",
+    "price": 15.0,
+    "category": "Sports",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 15,
+    "name": "Cooking Pan",
+    "price": 28.99,
+    "category": "Kitchen",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 16,
+    "name": "Ceramic Mug",
+    "price": 8.5,
+    "category": "Kitchen",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 17,
+    "name": "Smartphone Case",
+    "price": 12.0,
+    "category": "Electronics",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 18,
+    "name": "Formal Shoes",
+    "price": 65.0,
+    "category": "Footwear",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 19,
+    "name": "Sports Jacket",
+    "price": 54.99,
+    "category": "Clothing",
+    "image": "https://placehold.co/400"
+  },
+  {
+    "id": 20,
+    "name": "Bedside Table",
+    "price": 85.0,
+    "category": "Furniture",
+    "image": "https://placehold.co/400"
+  }
+]
